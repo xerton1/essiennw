@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essien Network Türkiye</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+    <!-- ÜST MENÜ (NAVBAR) -->
+    <header>
+        <div class="nav-logo">
+            <a href="index.html">
+                <img src="logo.png" alt="Essien Network Logo">
+            </a>
+        </div>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html" class="active">Ana Sayfa</a></li>
+                <li><a href="magaza.html">Mağaza</a></li>
+                <li><a href="oy.html">Oy Bölümü</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="sosyal.html">Sosyal Medya</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ANA SAYFA ICERIGI -->
+    <main>
+        <img src="logo.png" alt="Essien Network Büyük Logo" style="max-width: 100%; height: auto; max-height: 280px; margin-bottom: 25px; filter: drop-shadow(0 0 20px rgba(138, 43, 226, 0.4));">
+        <h1 class="section-title">Essien Network Türkiye</h1>
+        <p class="section-subtitle">Türkiye'nin en gelişmiş, kesintisiz ve adil TrapPvP topluluk sunucusuna hoş geldin!</p>
+        
+        <button class="play-btn" onclick="copyIP()">IP Adresini Kopyala: play.essiennetwork.com</button>
+    </main>
+
+    <script>
+        function copyIP() {
+            navigator.clipboard.writeText("play.essiennetwork.com");
+            alert("Sunucu IP adresi başarıyla kopyalandı! Minecraft'ı açıp aramıza katılabilirsin.");
+        }
+    </script>
+
+    <!-- ALT BİLGİ -->
+    <footer>
+        <p>&copy; 2026 Essien Network Türkiye. Tüm Hakları Saklıdır.</p>
+    </footer>
+
+    <!-- RESPONSIVE MOBIL MENU SCRIPT -->
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('nav-menu');
+            menu.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

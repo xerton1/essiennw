@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essien Network Türkiye</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+    <!-- ÜST MENÜ (NAVBAR) -->
+    <header>
+        <div class="nav-logo">
+            <a href="index.html">
+                <img src="logo.png" alt="Essien Network Logo">
+            </a>
+        </div>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="magaza.html">Mağaza</a></li>
+                <li><a href="oy.html" class="active">Oy Bölümü</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="sosyal.html">Sosyal Medya</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- OY BÖLÜMÜ ICERIGI -->
+    <main>
+        <h1 class="section-title">Oy Ver & Ödül Kazan</h1>
+        <p class="section-subtitle">Sunucumuzu listelerde yukarılara taşıyarak bize destek ol, karşılığında her gün oyun içi harika kasalar ve akçe kazan!</p>
+        
+        <div class="grid-container" style="max-width: 500px;">
+            <div class="card">
+                <h3>Minecraft-MP</h3>
+                <p>Her 24 saatte bir oy vererek oyun içinde 1 adet 'Oy Kasası Anahtarı' ve TrapPvP tuzak malzemeleri kazanabilirsin.</p>
+                <a href="https://minecraft-mp.com" target="_blank" class="play-btn" style="text-decoration: none; display: inline-block; padding: 12px 30px; font-size: 1rem; margin-top: 0; width: 100%;">Oy Verme Sayfasına Git</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- ALT BİLGİ -->
+    <footer>
+        <p>&copy; 2026 Essien Network Türkiye. Tüm Hakları Saklıdır.</p>
+    </footer>
+
+    <!-- RESPONSIVE MOBIL MENU SCRIPT -->
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('nav-menu');
+            menu.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

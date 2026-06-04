@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essien Network Türkiye</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+    <!-- ÜST MENÜ (NAVBAR) -->
+    <header>
+        <div class="nav-logo">
+            <a href="index.html">
+                <img src="logo.png" alt="Essien Network Logo">
+            </a>
+        </div>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="magaza.html">Mağaza</a></li>
+                <li><a href="oy.html">Oy Bölümü</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="sosyal.html" class="active">Sosyal Medya</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SOSYAL MEDYA ICERIGI -->
+    <main>
+        <h1 class="section-title">Sosyal Medya</h1>
+        <p class="section-subtitle">Büyük topluluk çekilişlerini kaçırmamak, duyurulardan anında haberdar olmak ve bizimle etkileşime geçmek için resmi hesaplarımızı takip et!</p>
+        
+        <div class="social-links">
+            <a href="https://discord.gg/277wSVnGhS" target="_blank" class="social-btn" style="border-color: #5865F2; background: rgba(88, 101, 242, 0.1);">Discord</a>
+            <a href="https://www.tiktok.com/@t1ramc" target="_blank" class="social-btn" style="border-color: #000000; background: rgba(255, 255, 255, 0.05);">TikTok (@t1ramc)</a>
+            <a href="https://www.youtube.com/@essiennw" target="_blank" class="social-btn" style="border-color: #FF0000; background: rgba(255, 0, 0, 0.1);">YouTube (@essiennw)</a>
+            <a href="https://www.instagram.com/essiennw" target="_blank" class="social-btn" style="border-color: #E1306C; background: rgba(225, 48, 108, 0.1);">Instagram (essiennw)</a>
+        </div>
+    </main>
+
+    <!-- ALT BİLGİ -->
+    <footer>
+        <p>&copy; 2026 Essien Network Türkiye. Tüm Hakları Saklıdır.</p>
+    </footer>
+
+    <!-- RESPONSIVE MOBIL MENU SCRIPT -->
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('nav-menu');
+            menu.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

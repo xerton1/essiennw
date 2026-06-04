@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essien Network Türkiye</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+    <!-- ÜST MENÜ (NAVBAR) -->
+    <header>
+        <div class="nav-logo">
+            <a href="index.html">
+                <img src="logo.png" alt="Essien Network Logo">
+            </a>
+        </div>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="magaza.html">Mağaza</a></li>
+                <li><a href="oy.html">Oy Bölümü</a></li>
+                <li><a href="hakkimizda.html" class="active">Hakkımızda</a></li>
+                <li><a href="sosyal.html">Sosyal Medya</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HAKKIMIZDA ICERIGI -->
+    <main>
+        <h1 class="section-title">Hakkımızda</h1>
+        <p class="section-subtitle">Essien Network Türkiye'nin arkasındaki vizyonu ve hedeflerimizi yakından tanıyın.</p>
+        
+        <div style="background: var(--acik-arkaplan); padding: 40px; border-radius: 12px; border: 1px solid #222235; border-left: 5px solid var(--mavi); max-width: 800px; text-align: left; margin-top: 20px; line-height: 1.8;">
+            <p style="margin-bottom: 20px; color: #e0e0f0;">
+                <strong>Essien Network Türkiye</strong>, Minecraft topluluğuna en sürükleyici ve rekabetçi <strong>TrapPvP</strong> deneyimini sunmak amacıyla kurulmuştur. Oyuncularımızın zekice tuzaklar kurup yeteneklerini sergileyebileceği, adil ve hilesiz bir ortam sunmak en büyük önceliğimizdir.
+            </p>
+            <p style="margin-bottom: 20px; color: #e0e0f0;">
+                Yüksek performanslı sunucu donanımlarımız ve tamamen TrapPvP moduna özel optimize edilmiş eklenti altyapımız sayesinde sıfır gecikme (lag) ile akıcı bir savaş deneyimi vadediyoruz.
+            </p>
+            <p style="color: #b0b0c0; font-style: italic;">
+                "Hedefimiz, tuzak kurma sanatını en üst seviyeye taşıyarak Türkiye'nin en büyük TrapPvP topluluğu olmaktır."
+            </p>
+        </div>
+    </main>
+
+    <!-- ALT BİLGİ -->
+    <footer>
+        <p>&copy; 2026 Essien Network Türkiye. Tüm Hakları Saklıdır.</p>
+    </footer>
+
+    <!-- RESPONSIVE MOBIL MENU SCRIPT -->
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('nav-menu');
+            menu.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
